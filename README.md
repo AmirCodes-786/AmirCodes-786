@@ -42,6 +42,19 @@ Netlify • Render • Vercel
 
 ## 🔥 Featured Projects
 
+| Project | Live Demo |
+| --- | --- |
+| 🎓 Advirel — AI academic workspace | [Explore](https://advirel.vercel.app) |
+| 🧠 QuizForge AI — AI assessments | [Explore](https://suhel-ai-quiz.vercel.app) |
+| 💬 VibeHub — Social media | [Explore](https://vibehub-app.vercel.app) |
+| 🤖 AI Chatbot | [Explore](https://suhel-chatbot.vercel.app) |
+| 📄 AI Resume Analyzer | [Explore](https://suhel-resume-analyzer.vercel.app) |
+| 🎵 Suhel Music | [Explore](https://amir-sohel-music.netlify.app) |
+
+**[View my portfolio](https://suhel-developer-portfolio.vercel.app)**
+
+### More projects
+
 ### 🤖 AI Chatbot Assistant
 Real-time AI chatbot with streaming responses, image analysis, and web search.
 
