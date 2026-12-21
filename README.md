@@ -1,109 +1,52 @@
-<h1 align="center">Hi 👋, I'm Suhel Ansari</h1>
-<h3 align="center">🚀 Full Stack Developer | AI Builder | MERN Stack</h3>
+# Suhel Ansari
 
-<p align="center">
-Building AI-powered web apps and modern full-stack applications.
-</p>
+**AI & Full-Stack Developer · BCA Data Science & Artificial Intelligence · ICFAI University, Jharkhand · Class of 2027**
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;AI+Engineer;MERN+Stack+Developer;Building+AI+Tools&center=true&width=500&height=45">
-</p>
+I build complete software products that combine web engineering and applied AI. My flagship projects include **Advirel**, an AI academic workspace using retrieval-augmented generation (RAG), **QuizForge AI**, an assessment and active-recall platform, and **VibeHub**, a full-stack social application.
 
----
+[Developer portfolio](https://suhel-developer-portfolio.vercel.app) · [Engineering case studies](https://suhel-developer-portfolio.vercel.app/projects) · [LinkedIn](https://www.linkedin.com/in/suhel-ansari-2a932224b)
 
-## 🚀 About Me
+## Featured engineering projects
 
-- 💻 Full Stack Developer  
-- 🤖 Building AI-powered web applications  
-- 🎓 BCA Data Science & AI Student  
-- 🌱 Currently learning **Data Structures & Algorithms in Java**  
-- 🔥 Passionate about AI + Web Development  
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **Advirel (formerly FreshRise Academy)** | Document-grounded AI chat, custom AI tutors, academic content generation, educational games and account workflows | [Live](https://advirel.vercel.app) · [Engineering case study](https://suhel-developer-portfolio.vercel.app/projects/advirel) |
+| **QuizForge AI** | Multi-source study materials, AI quizzes, flashcards, multiplayer assessment and learning analytics | [Live](https://suhel-ai-quiz.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/ai-quiz-generator) |
+| **VibeHub** | Full-stack social networking, multimedia posts, conversations and user authentication | [Live](https://vibehub-app.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/vibehub) |
+| **AI Resume Builder** | AI-assisted resume editing, preview and export | [Live](https://suhel-resume-builder.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/ai-resume-builder) |
 
----
+## Project directory
 
-## 🧠 Tech Stack
+| Project | Details | Demo or source |
+| --- | --- | --- |
+| MERN Real-Time Chat App | [Case study](https://suhel-developer-portfolio.vercel.app/projects/mern-realtime-chat) | [Live](https://rs-chats.vercel.app) |
+| AI Resume Analyzer | [Case study](https://suhel-developer-portfolio.vercel.app/projects/ai-resume-analyzer) | [Live](https://suhel-resume-analyzer.vercel.app) |
+| AI Code Compiler | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-code-compiler) | [Live](https://suhel-compiler.vercel.app) |
+| AI Background Remover | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-background-remover) | [Live](https://suhel-bg-remover.vercel.app) |
+| Instagram Caption Generator | [Project details](https://suhel-developer-portfolio.vercel.app/projects/instagram-caption-generator) | [Live](https://suhel-caption-generator.vercel.app) |
+| AI Text Summarizer | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-text-summarizer) | [Live](https://rs-text-summarizer.vercel.app) |
+| AI YouTube Script Writer | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-youtube-script-writer) | [Live](https://suhel-script-writer.vercel.app) |
+| AI Thumbnail Generator | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-thumbnail-generator) | [Live](https://suhel-thumbnail-generator.vercel.app) |
+| AI Link Shortener | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-link-shortener) | [Live](https://suhel-short.vercel.app) |
+| Suhel Music | [Project details](https://suhel-developer-portfolio.vercel.app/projects/suhel-music) | [Live](https://amir-sohel-music.netlify.app) |
+| Suhel Ansari — Developer Portfolio | [Project details](https://suhel-developer-portfolio.vercel.app/projects/personal-portfolio) | [Live](https://suhel-developer-portfolio.vercel.app) |
+| AI Chatbot | [Project details](https://suhel-developer-portfolio.vercel.app/projects/ai-chatbot) | [Live](https://suhel-chatbot.vercel.app) |
+| MedFlow — Patient Management Demo | [Project details](https://suhel-developer-portfolio.vercel.app/projects/medflow) | [Public repository](https://github.com/AmirCodes-786/suhel-patient-management-system) |
+| Suhel Music Pro | [Project details](https://suhel-developer-portfolio.vercel.app/projects/suhel-music-pro) | [Public repository](https://github.com/AmirCodes-786/suhel-music-pro) |
+| Suhel Media Downloader | [Project details](https://suhel-developer-portfolio.vercel.app/projects/media-downloader) | [Public repository](https://github.com/AmirCodes-786/media-downloader) |
 
-### Frontend
-HTML • CSS • JavaScript • React • GSAP • Spline
+## Technical focus
 
-### Backend
-Node.js • Express.js
+- **Frontend:** React, JavaScript, Tailwind CSS, Framer Motion, GSAP
+- **Backend:** Node.js, Express, REST APIs, real-time streaming and authentication
+- **Data:** MongoDB, MongoDB Atlas Vector Search
+- **Applied AI:** Retrieval-augmented generation, Gemini, Groq, document ingestion, model integration and structured outputs
+- **Engineering:** Java, data structures and algorithms, Git, testing, Vercel and Render
 
-### Database
-MongoDB
+## Education
 
-### AI Tools
-OpenAI APIs • Puter.js • AI Integrations
+Bachelor of Computer Applications (BCA), Data Science & Artificial Intelligence — The ICFAI University, Jharkhand, Ranchi (2024–2027 expected).
 
-### Deployment
-Netlify • Render • Vercel
+I am interested in software developer, full-stack and AI application engineering roles. For project discussions or recruitment, see my [portfolio contact page](https://suhel-developer-portfolio.vercel.app/contact) or [LinkedIn](https://www.linkedin.com/in/suhel-ansari-2a932224b).
 
----
-
-## 🔥 Featured Projects
-
-| Project | Live Demo |
-| --- | --- |
-| 🎓 Advirel — AI academic workspace | [Explore](https://advirel.vercel.app) |
-| 🧠 QuizForge AI — AI assessments | [Explore](https://suhel-ai-quiz.vercel.app) |
-| 💬 VibeHub — Social media | [Explore](https://vibehub-app.vercel.app) |
-| 🤖 AI Chatbot | [Explore](https://suhel-chatbot.vercel.app) |
-| 📄 AI Resume Analyzer | [Explore](https://suhel-resume-analyzer.vercel.app) |
-| 🎵 Suhel Music | [Explore](https://amir-sohel-music.netlify.app) |
-
-**[View my portfolio](https://suhel-developer-portfolio.vercel.app)**
-
-### More projects
-
-### 🤖 AI Chatbot Assistant
-Real-time AI chatbot with streaming responses, image analysis, and web search.
-
-### 📄 AI Resume Builder
-Generate professional resumes using AI with live preview and export.
-
-### 🔎 AI Resume Analyzer
-Upload resume and get AI feedback with improvement suggestions.
-
-### 🖼️ AI Background Remover
-Remove image backgrounds instantly using AI.
-
-### 🎬 AI YouTube Script Generator
-Generate YouTube scripts using AI.
-
-### 💬 MERN Real-Time Chat App
-Full-stack chat application built with MERN.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AmirCodes-786&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AmirCodes-786&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirCodes-786&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🌐 Connect With Me
-
-LinkedIn  
-https://www.linkedin.com/in/suhel-ansari-2a932224b
-
-Portfolio  
-https://suhel-developer-portfolio.vercel.app
-
----
-
-## 🐍 Contribution Snake
-
-![snake gif](https://github.com/AmirCodes-786/AmirCodes-786/blob/output/github-contribution-grid-snake.svg)
-
-
-⭐ If you like my work, consider following me!
+Some product source repositories are private; public demos and engineering case studies are provided instead. Public project repositories are linked where available.
