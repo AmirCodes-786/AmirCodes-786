@@ -1,6 +1,6 @@
 # Suhel Ansari
 
-**AI & Full-Stack Developer · BCA Data Science & Artificial Intelligence · ICFAI University, Jharkhand · Class of 2027**
+**AI & Full-Stack Developer · BCA Data Science & Artificial Intelligence · ICFAI Tech School, ICFAI University, Jharkhand · Class of 2027**
 
 I build complete software products that combine web engineering and applied AI. My flagship projects include **Advirel**, an AI academic workspace using retrieval-augmented generation (RAG), **QuizForge AI**, an assessment and active-recall platform, and **VibeHub**, a full-stack social application.
 
@@ -10,7 +10,7 @@ I build complete software products that combine web engineering and applied AI. 
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| **Advirel (formerly FreshRise Academy)** | Document-grounded AI chat, custom AI tutors, academic content generation, educational games and account workflows | [Live](https://advirel.vercel.app) · [Engineering case study](https://suhel-developer-portfolio.vercel.app/projects/advirel) |
+| **Advirel (formerly FreshRise Academy)** | Document-grounded AI chat, custom AI tutors, academic content generation, educational games and account workflows | [Live](https://advirel.vercel.app) · [Engineering case study](https://suhel-developer-portfolio.vercel.app/projects/advirel) · [Retrieval architecture notes](https://suhel-developer-portfolio.vercel.app/engineering/advirel-retrieval-architecture) |
 | **QuizForge AI** | Multi-source study materials, AI quizzes, flashcards, multiplayer assessment and learning analytics | [Live](https://suhel-ai-quiz.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/ai-quiz-generator) |
 | **VibeHub** | Full-stack social networking, multimedia posts, conversations and user authentication | [Live](https://vibehub-app.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/vibehub) |
 | **AI Resume Builder** | AI-assisted resume editing, preview and export | [Live](https://suhel-resume-builder.vercel.app) · [Case study](https://suhel-developer-portfolio.vercel.app/projects/ai-resume-builder) |
@@ -45,8 +45,9 @@ I build complete software products that combine web engineering and applied AI. 
 
 ## Education
 
-Bachelor of Computer Applications (BCA), Data Science & Artificial Intelligence — The ICFAI University, Jharkhand, Ranchi (2024–2027 expected).
+Bachelor of Computer Applications (BCA), Data Science & Artificial Intelligence — ICFAI Tech School, The ICFAI University, Jharkhand, Ranchi (2024–2027 expected).
 
 I am interested in software developer, full-stack and AI application engineering roles. For project discussions or recruitment, see my [portfolio contact page](https://suhel-developer-portfolio.vercel.app/contact) or [LinkedIn](https://www.linkedin.com/in/suhel-ansari-2a932224b).
 
 Some product source repositories are private; public demos and engineering case studies are provided instead. Public project repositories are linked where available.
+
