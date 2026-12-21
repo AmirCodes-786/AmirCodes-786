@@ -35,6 +35,11 @@ I build complete software products that combine web engineering and applied AI. 
 | Suhel Music Pro | [Project details](https://suhel-developer-portfolio.vercel.app/projects/suhel-music-pro) | [Public repository](https://github.com/AmirCodes-786/suhel-music-pro) |
 | Suhel Media Downloader | [Project details](https://suhel-developer-portfolio.vercel.app/projects/media-downloader) | [Public repository](https://github.com/AmirCodes-786/media-downloader) |
 
+## Engineering writing
+
+- [Designing document retrieval for Advirel: relevance, coverage and access boundaries](https://suhel-developer-portfolio.vercel.app/engineering/advirel-retrieval-architecture)
+- [Evaluating a document-grounded AI tutor before trusting its answers](engineering/evaluating-document-grounded-ai.md) — an evaluation methodology for retrieval relevance, document coverage, citation support, authorization and latency.
+
 ## Technical focus
 
 - **Frontend:** React, JavaScript, Tailwind CSS, Framer Motion, GSAP
