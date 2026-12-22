@@ -98,7 +98,11 @@ Full-stack chat application built with MERN.
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AmirCodes-786&show_icons=true&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/AmirCodes-786"><img src="./profile/contributions.svg" alt="GitHub contributions in the last year, including anonymized private activity"/></a>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=AmirCodes-786&show_icons=true&theme=tokyonight&hide_border=true&hide=commits&custom_title=Public%20GitHub%20Stats" alt="Public GitHub statistics; public-only commit count omitted"/>
 </p>
 
 <p align="center">
