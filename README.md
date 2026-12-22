@@ -94,7 +94,7 @@ Full-stack chat application built with MERN.
 ## 📊 GitHub Stats
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com?user=AmirCodes-786&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/AmirCodes-786"><img src="./profile/streak.svg" alt="All-time contributions, current streak and longest contribution streak"/></a>
 </p>
 
 <p align="center">
@@ -102,11 +102,11 @@ Full-stack chat application built with MERN.
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AmirCodes-786&show_icons=true&theme=tokyonight&hide_border=true&hide=commits&custom_title=Public%20GitHub%20Stats" alt="Public GitHub statistics; public-only commit count omitted"/>
+<img src="./profile/activity-stats.svg" alt="Verified GitHub development activity: active days, monthly contributions and peak daily activity"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirCodes-786&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="./profile/languages.svg" alt="Most used repository languages, with public or accessible private repository scope"/>
 </p>
 
 ---
@@ -123,7 +123,11 @@ https://suhel-developer-portfolio.vercel.app
 
 ## 🐍 Contribution Snake
 
-![snake gif](https://github.com/AmirCodes-786/AmirCodes-786/blob/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmirCodes-786/AmirCodes-786/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmirCodes-786/AmirCodes-786/output/github-contribution-grid-snake.svg"/>
+  <img alt="Animated snake on the updated GitHub contribution calendar" src="https://raw.githubusercontent.com/AmirCodes-786/AmirCodes-786/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 
 ⭐ If you like my work, consider following me!
