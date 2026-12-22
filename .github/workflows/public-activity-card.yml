@@ -1,12 +1,13 @@
-name: Refresh public GitHub activity card
+name: Refresh GitHub profile activity and languages
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 1 * * 1'
+    - cron: '17 1,13 * * *'
   push:
     paths:
       - '.github/workflows/public-activity-card.yml'
+      - 'profile/update_activity.py'
 
 permissions:
   contents: write
@@ -19,66 +20,19 @@ jobs:
   refresh:
     if: github.repository == 'AmirCodes-786/AmirCodes-786'
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Read public contribution aggregate from GitHub
+      - name: Calculate activity, streaks and language bytes
         env:
           GH_TOKEN: ${{ github.token }}
+          PRIVATE_METADATA_TOKEN: ${{ secrets.PRIVATE_METADATA_TOKEN }}
+        run: python3 profile/update_activity.py
+      - name: Commit generated profile cards only
         run: |
-          python3 - <<'PY'
-          import datetime
-          import json
-          import os
-          import pathlib
-          import urllib.request
-          
-          query = "query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar { totalContributions } restrictedContributionsCount } } }"
-          payload = json.dumps({"query": query, "variables": {"login": os.environ["GITHUB_REPOSITORY_OWNER"]}}).encode()
-          request = urllib.request.Request("https://api.github.com/graphql", data=payload, headers={
-              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
-              "Content-Type": "application/json",
-              "Accept": "application/vnd.github+json",
-              "User-Agent": "public-activity-card"
-          })
-          with urllib.request.urlopen(request, timeout=25) as response:
-              result = json.load(response)
-          if result.get("errors"):
-              raise RuntimeError("GitHub did not return an authorized contribution aggregate.")
-          collection = result["data"]["user"]["contributionsCollection"]
-          count = collection["contributionCalendar"]["totalContributions"]
-          restricted = collection["restrictedContributionsCount"]
-          if not isinstance(count, int) or not isinstance(restricted, int) or not 0 <= restricted <= count:
-              raise RuntimeError("Unexpected aggregate, refusing to publish.")
-          date = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
-          scope = "Public + anonymized private activity" if restricted else "Private contribution counts unavailable or not enabled"
-          desc_scope = "including anonymized private activity" if restricted else "private contribution counts unavailable or not enabled"
-          template = """<svg xmlns="http://www.w3.org/2000/svg" width="495" height="156" viewBox="0 0 495 156" role="img" aria-labelledby="title desc">
-            <title id="title">Suhel Ansari — GitHub activity</title>
-            <desc id="desc">__COUNT__ GitHub contributions in the last year, __DESC_SCOPE__, checked __DATE__.</desc>
-            <rect width="495" height="156" rx="8" fill="#1a1b27"/>
-            <text x="25" y="31" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="19">Suhel's GitHub Activity</text>
-            <circle cx="40" cy="70" r="14" fill="#33415e"/>
-            <path d="M31 70h5l3-7 5 14 3-7h4" stroke="#9ece6a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-            <text x="65" y="66" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Contributions in the last year</text>
-            <text x="65" y="92" fill="#9ece6a" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="28">__COUNT__</text>
-            <text x="25" y="119" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="11">__SCOPE__</text>
-            <text x="25" y="139" fill="#7884a4" font-family="Segoe UI, Arial, sans-serif" font-size="10">Source: GitHub contribution calendar · Checked __DATE__</text>
-          </svg>
-          """
-          card = template.replace("__COUNT__", f"{count:,}").replace("__DATE__", date).replace("__SCOPE__", scope).replace("__DESC_SCOPE__", desc_scope)
-          path = pathlib.Path("profile/contributions.svg")
-          path.parent.mkdir(parents=True, exist_ok=True)
-          path.write_text(card, encoding="utf-8")
-          print(f"Contribution calendar: {count}; anonymized contributions included: {restricted > 0}")
-          PY
-      - name: Commit activity snapshot only
-        run: |
-          git add profile/contributions.svg
-          if git diff --cached --quiet; then
-            exit 0
-          fi
+          git add profile/contributions.svg profile/streak.svg profile/activity-stats.svg profile/languages.svg
+          if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public GitHub activity card'
+          git commit -m 'Refresh profile activity and language cards'
           git push
