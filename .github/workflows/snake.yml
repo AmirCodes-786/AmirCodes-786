@@ -2,24 +2,45 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: '0 */12 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
 
 jobs:
   build:
+    if: github.repository == 'AmirCodes-786/AmirCodes-786'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 10
     steps:
-      - uses: Platane/snk@v3
+      - uses: actions/checkout@v4
         with:
-          github_user_name: AmirCodes-786
+          ref: output
+          path: output
+      - name: Generate fresh light and dark snakes from the public contribution calendar
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-
-      - name: Push snake
-        uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            dist/github-contribution-grid-snake.svg?palette=github
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - name: Publish updated animations to the existing output branch
+        run: |
+          test -s dist/github-contribution-grid-snake.svg
+          test -s dist/github-contribution-grid-snake-dark.svg
+          cp dist/github-contribution-grid-snake*.svg output/
+          git -C output add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          if git -C output diff --cached --quiet; then exit 0; fi
+          git -C output config user.name 'github-actions[bot]'
+          git -C output config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C output commit -m 'Regenerate contribution snake'
+          git -C output push origin output
