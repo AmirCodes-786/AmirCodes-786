@@ -23,20 +23,36 @@ Building AI-powered web apps and modern full-stack applications.
 
 ## 🧠 Tech Stack
 
-### Frontend
-HTML • CSS • JavaScript • React • GSAP • Spline
+### Languages & Fundamentals
+<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark&perline=4" alt="Java, JavaScript, HTML5 and CSS3" />
 
-### Backend
-Node.js • Express.js
+Java • JavaScript • HTML5 • CSS3 • Data Structures & Algorithms
 
-### Database
-MongoDB
+### Frontend & Motion
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite&theme=dark&perline=3" alt="React, Tailwind CSS and Vite" />
 
-### AI Tools
-OpenAI APIs • Puter.js • AI Integrations
+![GSAP](https://img.shields.io/badge/GSAP-188038?style=flat-square&logo=gsap&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer%20Motion-6C47FF?style=flat-square&logo=framer&logoColor=white)
 
-### Deployment
-Netlify • Render • Vercel
+React • Tailwind CSS • Vite • GSAP • Framer Motion
+
+### Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark&perline=3" alt="Node.js, Express.js and MongoDB" />
+
+Node.js • Express.js • MongoDB
+
+### AI & LLM Engineering
+![Gemini](https://img.shields.io/badge/Gemini-1A73E8?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-EA580C?style=for-the-badge)
+
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=flat-square) ![Vector Search](https://img.shields.io/badge/Vector%20Search-16803C?style=flat-square&logo=mongodb&logoColor=white) ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-0E7490?style=flat-square)
+
+Gemini API • Groq API • Retrieval-Augmented Generation (RAG) • MongoDB Atlas Vector Search • LLM Integration
+
+### Development & Deployment
+<img src="https://skillicons.dev/icons?i=git,github,jest,postman,vercel,netlify&theme=dark&perline=6" alt="Git, GitHub, Jest, Postman, Vercel and Netlify" />
+
+![Render](https://img.shields.io/badge/Render-4354B7?style=flat-square&logo=render&logoColor=white)
+
+Git • GitHub • Jest • Postman • Vercel • Render • Netlify
 
 ---
 
