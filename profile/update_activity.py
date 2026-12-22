@@ -156,7 +156,7 @@ def list_repos(token, private):
             break
     else:
         raise ValueError("Too many repositories to calculate safely")
-    return [r for r in rows if r["owner"]["login"].lower()==OWNER.lower() and not r["fork"] and (private or not r["private"])]
+    return [r for r in rows if r["owner"]["login"].lower()==OWNER.lower() and not r["fork"] and r["name"].lower()!=OWNER.lower() and (private or not r["private"])]
 
 def language_card(public_token, private_token, today):
     token = private_token or public_token
@@ -193,7 +193,7 @@ def language_card(public_token, private_token, today):
         body.append(label(25,88,"No language byte data available",MUTED))
     bottom=108+25*((max(len(top),1)-1)//2)
     body.extend([label(25,bottom,scope,MUTED,10),
-                 label(25,bottom+18,f"{len(repos)} repositories · GitHub language bytes · {today.isoformat()}","#7884a4",10)])
+                 label(25,bottom+18,f"{len(repos)} project repos · GitHub language bytes · {today.isoformat()}","#7884a4",10)])
     write("languages.svg",svg(bottom+30,"Most Used Languages",f"Repository language byte totals. {scope}.",body))
     print(f"Language metadata: {len(repos)} owned non-fork repositories; private included={private_count>0}")
 
@@ -202,7 +202,14 @@ def main():
     rolling,days=collection(gh)
     lifetime=all_days(gh,rolling)
     activity_cards(rolling,days,lifetime,TODAY)
-    language_card(gh,os.environ.get("PRIVATE_METADATA_TOKEN",""),TODAY)
+    metadata_token = os.environ.get("PRIVATE_METADATA_TOKEN", "")
+    try:
+        language_card(gh,metadata_token,TODAY)
+    except Exception:
+        if not metadata_token:
+            raise
+        print("Private language metadata unavailable; refreshing explicitly public-only chart instead.")
+        language_card(gh,"",TODAY)
 
 if __name__=="__main__":
     main()
