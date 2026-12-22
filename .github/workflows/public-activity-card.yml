@@ -54,18 +54,18 @@ jobs:
           scope = "Public + anonymized private activity" if restricted else "Private contribution counts unavailable or not enabled"
           desc_scope = "including anonymized private activity" if restricted else "private contribution counts unavailable or not enabled"
           template = """<svg xmlns="http://www.w3.org/2000/svg" width="495" height="156" viewBox="0 0 495 156" role="img" aria-labelledby="title desc">
-  <title id="title">Suhel Ansari — GitHub activity</title>
-  <desc id="desc">__COUNT__ GitHub contributions in the last year, __DESC_SCOPE__, checked __DATE__.</desc>
-  <rect width="495" height="156" rx="8" fill="#1a1b27"/>
-  <text x="25" y="31" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="19">Suhel's GitHub Activity</text>
-  <circle cx="40" cy="70" r="14" fill="#33415e"/>
-  <path d="M31 70h5l3-7 5 14 3-7h4" stroke="#9ece6a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="65" y="66" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Contributions in the last year</text>
-  <text x="65" y="92" fill="#9ece6a" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="28">__COUNT__</text>
-  <text x="25" y="119" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="11">__SCOPE__</text>
-  <text x="25" y="139" fill="#7884a4" font-family="Segoe UI, Arial, sans-serif" font-size="10">Source: GitHub contribution calendar · Checked __DATE__</text>
-</svg>
-"""
+            <title id="title">Suhel Ansari — GitHub activity</title>
+            <desc id="desc">__COUNT__ GitHub contributions in the last year, __DESC_SCOPE__, checked __DATE__.</desc>
+            <rect width="495" height="156" rx="8" fill="#1a1b27"/>
+            <text x="25" y="31" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="19">Suhel's GitHub Activity</text>
+            <circle cx="40" cy="70" r="14" fill="#33415e"/>
+            <path d="M31 70h5l3-7 5 14 3-7h4" stroke="#9ece6a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="65" y="66" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Contributions in the last year</text>
+            <text x="65" y="92" fill="#9ece6a" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="28">__COUNT__</text>
+            <text x="25" y="119" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="11">__SCOPE__</text>
+            <text x="25" y="139" fill="#7884a4" font-family="Segoe UI, Arial, sans-serif" font-size="10">Source: GitHub contribution calendar · Checked __DATE__</text>
+          </svg>
+          """
           card = template.replace("__COUNT__", f"{count:,}").replace("__DATE__", date).replace("__SCOPE__", scope).replace("__DESC_SCOPE__", desc_scope)
           path = pathlib.Path("profile/contributions.svg")
           path.parent.mkdir(parents=True, exist_ok=True)
