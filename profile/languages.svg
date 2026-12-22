@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="188" viewBox="0 0 495 188" role="img" aria-labelledby="t d">
+<title id="t">Most Used Languages</title><desc id="d">Repository language byte totals. Public non-fork repositories only.</desc>
+<rect width="495" height="188" rx="8" fill="#1a1b27"/>
+<text x="25" y="31" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start">Most Used Languages</text>
+<rect x="25.00" y="51" width="227.80" height="12" rx="2" fill="#e5c07b"/>
+<circle cx="29" cy="82" r="4" fill="#e5c07b"/>
+<text x="39" y="86" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">JavaScript 51.2%</text>
+<rect x="252.80" y="51" width="112.79" height="12" rx="2" fill="#61afef"/>
+<circle cx="259" cy="82" r="4" fill="#61afef"/>
+<text x="269" y="86" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">CSS 25.3%</text>
+<rect x="365.59" y="51" width="94.24" height="12" rx="2" fill="#c678dd"/>
+<circle cx="29" cy="107" r="4" fill="#c678dd"/>
+<text x="39" y="111" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">HTML 21.2%</text>
+<rect x="459.83" y="51" width="9.65" height="12" rx="2" fill="#e06c75"/>
+<circle cx="259" cy="107" r="4" fill="#e06c75"/>
+<text x="269" y="111" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Python 2.2%</text>
+<rect x="469.48" y="51" width="0.52" height="12" rx="2" fill="#56b6c2"/>
+<circle cx="29" cy="132" r="4" fill="#56b6c2"/>
+<text x="39" y="136" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start">Dockerfile 0.1%</text>
+<text x="25" y="158" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start">Public non-fork repositories only</text>
+<text x="25" y="176" fill="#7884a4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start">4 repositories · GitHub language bytes · 2026-12-22</text>
+</svg>
