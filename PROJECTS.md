@@ -37,6 +37,8 @@ I build complete software products that combine web engineering and applied AI. 
 
 ## Engineering writing
 
+- [Making AI-generated quizzes reliable enough to use: QuizForge AI](engineering/quizforge-assessment-validation.md) — a source-informed engineering note and runnable, tested public validation example.
+
 - [Designing document retrieval for Advirel: relevance, coverage and access boundaries](https://suhel-developer-portfolio.vercel.app/engineering/advirel-retrieval-architecture)
 - [Evaluating a document-grounded AI tutor before trusting its answers](engineering/evaluating-document-grounded-ai.md) — an evaluation methodology for retrieval relevance, document coverage, citation support, authorization and latency.
 
